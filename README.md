@@ -1,5 +1,7 @@
 # Cube Memory MCP Server
 
+[![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/ronnytome/cube-memory-mcp) [![Hermes Agent Plugin](https://img.shields.io/badge/Hermes_Agent-Official_Plugin-00E599?style=flat)](https://hermes-agent.nousresearch.com/marketplace/cube-memory)
+
 [![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/ronnytome/cube-memory-mcp)
 
 Official Model Context Protocol (MCP) connector for **[Cube Memory](https://cubememory.com.br)** — persistent, encrypted, exact-retrieval memory and code intelligence for AI agents.
