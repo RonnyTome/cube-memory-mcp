@@ -1,5 +1,7 @@
 # Cube Memory MCP Server
 
+[![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/ronnytome/cube-memory-mcp)
+
 Official Model Context Protocol (MCP) connector for **[Cube Memory](https://cubememory.com.br)** — persistent, encrypted, exact-retrieval memory and code intelligence for AI agents.
 
 ## Key Features
